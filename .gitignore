@@ -1,0 +1,21 @@
+# Ignorar entornos virtuales
+venv/
+ENV/
+env/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Config de VS Code
+.vscode/
+
+# Archivos grandes de modelos o datasets (si no quieres subirlos)
+*.h5
+Dataset/
